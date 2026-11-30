@@ -3,7 +3,6 @@ class Solution {
 public:
     int romanToInt(string s) {
         int ans1 = 0;
-
         for (int i = 0; i < s.length(); i++) {
             int curr, next = 0;
 
