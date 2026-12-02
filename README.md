@@ -179,6 +179,7 @@ This is a personal practice repository, but suggestions, corrections, or more op
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0048-rotate-image/) | Medium |
@@ -190,6 +191,7 @@ This is a personal practice repository, but suggestions, corrections, or more op
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0231-power-of-two](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0509-fibonacci-number/) | Easy |
 ## Sorting
@@ -251,4 +253,8 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0075-sort-colors/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
