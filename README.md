@@ -192,6 +192,7 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
+| [0206-reverse-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0231-power-of-two/) | Easy |
 | [0509-fibonacci-number](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0509-fibonacci-number/) | Easy |
 ## Sorting
@@ -257,4 +258,5 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
+| [0206-reverse-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0206-reverse-linked-list/) | Easy |
 <!---LeetCode Topics End-->
