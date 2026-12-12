@@ -140,6 +140,7 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | [0287-find-the-duplicate-number](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0287-find-the-duplicate-number/) | Medium |
 | [0344-reverse-string](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0349-intersection-of-two-arrays/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0905-sort-array-by-parity/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -264,4 +265,5 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0002-add-two-numbers/) | Medium |
 | [0206-reverse-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0206-reverse-linked-list/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
