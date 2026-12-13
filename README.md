@@ -143,6 +143,7 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | [0349-intersection-of-two-arrays](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0349-intersection-of-two-arrays/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0905-sort-array-by-parity/) | Easy |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,4 +269,5 @@ This is a personal practice repository, but suggestions, corrections, or more op
 | [0019-remove-nth-node-from-end-of-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Easy/0876-middle-of-the-linked-list/) | Easy |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/peswani-mayank/DSA-Questions-Practise/tree/main/C++/Medium/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 <!---LeetCode Topics End-->
