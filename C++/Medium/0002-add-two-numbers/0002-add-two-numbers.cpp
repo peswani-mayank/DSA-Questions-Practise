@@ -15,7 +15,7 @@ public:
         // Ye answer linked list ka starting point hai.
         ListNode*dummy=new ListNode(0);
         //temp node m dummy ko copy krliya h
-        //// temp answer linked list ke last node ko point karega.
+        // temp answer linked list ke last node ko point karega.
         ListNode*temp=dummy;
         int carry=0;// Carry ko initially 0 rakha.
 
